@@ -1,0 +1,7 @@
+{
+  "name": "Solano High School SafeLearner",
+  "description": "Emergency disaster triage, student safety reporting, and guardian verification portal for Solano High School.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

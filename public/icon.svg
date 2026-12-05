@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="128" fill="#1e3a8a"/>
+  <!-- Outer Shield -->
+  <path d="M256 64L384 116V248C384 340 328 412 256 448C184 412 128 340 128 248V116L256 64Z" fill="#1e40af" stroke="#f59e0b" stroke-width="14" stroke-linejoin="round"/>
+  <!-- Inner Shield Accent -->
+  <path d="M256 94L360 136V244C360 322 314 384 256 418C198 384 152 322 152 244V136L256 94Z" fill="#172554"/>
+  <!-- Cross / First Aid -->
+  <path d="M256 160V320M176 240H336" stroke="#ffffff" stroke-width="26" stroke-linecap="round"/>
+  <!-- Torch Flame -->
+  <path d="M256 150C256 150 286 190 286 215C286 232 272 246 256 246C240 246 226 232 226 215C226 190 256 150 256 150Z" fill="#f59e0b"/>
+  <path d="M256 175C256 175 272 200 272 215C272 224 265 232 256 232C247 232 240 224 240 215C240 200 256 175 256 175Z" fill="#fbbf24"/>
+  <!-- Torch Base -->
+  <path d="M240 246H272L266 290H246L240 246Z" fill="#d97706"/>
+</svg>
